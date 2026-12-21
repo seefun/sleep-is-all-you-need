@@ -28,6 +28,14 @@ No deterministic rule improves either bound. Reading today’s quote is free. A 
 
 At **n = 42**, five visits guarantee a factor of 2. Six guarantee 83/42. The sixth visit buys the word *less* in *less than twice*. The word *twice* is available on the cheaper plan.
 
+For an initial quote of **n = 365**, the same theorem gives:
+
+| Visits | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Best ratio | 365 | 96/5 | 29/4 | 9/2 | 156/47 | 142/51 | 19/8 | 32/15 | 2 | 729/365 |
+
+Nine visits are needed to reach 2 − 1/365; eight already guarantee exactly 2. For any n and budget b, the [certificate calculator](scripts/guarantee.py) computes the exact answer: `python3 scripts/guarantee.py 365` prints this table.
+
 Section 9 changes one assumption. There are at least two researchers, each with a job costing **n > 1**. Everyone who starts on the first day of work pays full price. The method is free for everyone else the next day. To minimize the total bill, exactly one person should get up today and the rest tomorrow. The proof does not say who.
 
 ## Verify locally
@@ -54,6 +62,8 @@ With Make and Python 3.9 or later, run the full check or individual steps.
 | `make fresh` | Optionally replay the full import closure in a fresh environment |
 
 The [finite tests](scripts/check.py) enumerate 17,576 price histories for **1 ≤ n ≤ 8**. They solve a finite game independently of the proposed policy, then check its optimality and 4,488 rational target cases. The unrestricted proofs are in Lean. Neither check predicts a model release.
+
+The calculator is also checked against those finite games and the n = 365 table.
 
 ## Credits and license
 
