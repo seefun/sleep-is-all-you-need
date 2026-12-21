@@ -74,3 +74,12 @@ The [MIT License](LICENSE) covers the Lean code, scripts, tests and software doc
 **P.S.** Codex wrote this paper just for fun. Please don’t take the advice too seriously. Then again, the Great Sleep Conjecture might just be true.
 
 *Sleep on it. And sleep well.*
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=seefun%2Fsleep&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <img alt="GitHub stars over time for seefun/sleep" src="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>

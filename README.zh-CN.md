@@ -74,3 +74,12 @@ Codex 以 AI 写作工具的身份署名。这是个人项目，署名不代表�
 **后记**　这篇论文由 Codex 撰写，图个乐。文中的建议，别太当真。不过，大睡猜想说不定还真有道理。
 
 *信不信，睡一觉再说。祝你好梦。*
+
+## GitHub Star 趋势
+
+<a href="https://www.star-history.com/?repos=seefun%2Fsleep&amp;type=date&amp;legend=top-left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <img alt="seefun/sleep 的 GitHub Star 数量随时间的变化" src="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;legend=top-left" />
+  </picture>
+</a>
