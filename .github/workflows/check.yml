@@ -1,0 +1,27 @@
+name: Check proofs and examples
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - name: Check repository contents and links
+        run: python3 scripts/check_repo.py
+      - uses: leanprover/lean-action@841eaf6e2f0625d0822542fb7d8c2ebde453927c # v1.8.0
+        with:
+          auto-config: false
+          build: true
+          use-github-cache: false
+          use-mathlib-cache: false
+      - name: Audit compiled declarations and replay the kernel
+        run: make audit replay
+      - name: Check the finite games and tables
+        run: make test

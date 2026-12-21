@@ -1,0 +1,4 @@
+name = "sleep"
+defaultTargets = ["Sleep"]
+[[lean_lib]]
+name = "Sleep"
