@@ -67,7 +67,9 @@ lake env lean Audit.lean
 
 Codex 以 AI 写作工具的身份署名。这是个人项目，署名不代表相关机构为论文背书。
 
-[MIT 许可证](LICENSE) 适用于 Lean 代码、脚本、测试和软件文档。`paper/` 下的两份 PDF 不在许可范围内，论文和插图由作者保留权利。
+Lean 代码、脚本、测试和软件文档采用 [MIT + NO CLAUDE 许可证（MITNC-1.0）](LICENSE)。这份[源码可见许可证](https://github.com/the-shop/mitnc)将 Anthropic 及第 2(a) 条列明的其他相关方排除在授权范围之外。根据第 2(c) 条，独立用户为自己开展与 Anthropic 无关的工作时，可以自由选择工具。
+
+`paper/` 下的两份 PDF 不在许可范围内，论文和插图由作者保留权利。
 
 ---
 
@@ -77,9 +79,9 @@ Codex 以 AI 写作工具的身份署名。这是个人项目，署名不代表�
 
 ## GitHub Star 趋势
 
-<a href="https://www.star-history.com/?repos=seefun%2Fsleep&amp;type=date&amp;legend=top-left">
+<a href="https://www.star-history.com/?repos=seefun%2Fsleep-is-all-you-need&amp;type=date&amp;legend=top-left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <img alt="seefun/sleep 的 GitHub Star 数量随时间的变化" src="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=seefun/sleep-is-all-you-need&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <img alt="seefun/sleep-is-all-you-need 的 GitHub Star 数量随时间的变化" src="https://api.star-history.com/chart?repos=seefun/sleep-is-all-you-need&amp;type=date&amp;legend=top-left" />
   </picture>
 </a>

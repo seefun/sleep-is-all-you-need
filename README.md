@@ -67,7 +67,9 @@ The opening epigraphs pair [Boris Cherny on Tech Credit](https://x.com/bcherny/s
 
 Codex is credited as the AI writing tool. This is a personal project. No institutional endorsement is implied.
 
-The [MIT License](LICENSE) covers the Lean code, scripts, tests and software documentation. The two PDFs in `paper/` are excluded. The authors retain their rights to the paper and figures.
+The Lean code, scripts, tests and software documentation are available under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). This [source-available license](https://github.com/the-shop/mitnc) excludes Anthropic and the other parties listed in Section 2(a). Independent users may choose their own tools for their own non-Anthropic purposes under Section 2(c).
+
+The two PDFs in `paper/` are excluded from this license. The authors retain their rights to the paper and figures.
 
 ---
 
@@ -77,9 +79,9 @@ The [MIT License](LICENSE) covers the Lean code, scripts, tests and software doc
 
 ## Star History
 
-<a href="https://www.star-history.com/?repos=seefun%2Fsleep&amp;type=date&amp;legend=top-left">
+<a href="https://www.star-history.com/?repos=seefun%2Fsleep-is-all-you-need&amp;type=date&amp;legend=top-left">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;theme=dark&amp;legend=top-left" />
-    <img alt="GitHub stars over time for seefun/sleep" src="https://api.star-history.com/chart?repos=seefun/sleep&amp;type=date&amp;legend=top-left" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=seefun/sleep-is-all-you-need&amp;type=date&amp;theme=dark&amp;legend=top-left" />
+    <img alt="GitHub stars over time for seefun/sleep-is-all-you-need" src="https://api.star-history.com/chart?repos=seefun/sleep-is-all-you-need&amp;type=date&amp;legend=top-left" />
   </picture>
 </a>
