@@ -13,7 +13,7 @@ A job will take you a year. You spend a year doing it. The next day a company re
 Waiting would have saved 364 days of work and delayed delivery by two days. The author reports the first number. The editor supplies the second.
 
 <p align="center">
-  <img src="assets/figure-0.en.png" width="560" alt="Figure 0, a satire. The all-nighter group makes steady progress. When a new AI model comes out, the sleeping group shoots past it. Reviewer 2 asks for the raw data. The authors were in the control group." />
+  <img src="assets/figure-0.en.png" width="560" alt="In this illustration, research output rises steadily for the group pulling all-nighters. When a new AI model comes out, the sleeping group shoots past it." />
 </p>
 
 ## When should the alarm ring?
