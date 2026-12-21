@@ -6,7 +6,7 @@
 
 **Xi Fang** (DeepSleep Technology) and **Codex** (OpenAI)
 
-[English PDF](paper/Sleep-Is-All-You-Need.pdf) · [中英文逐段对照 PDF](paper/Sleep-Is-All-You-Need.zh-en.pdf) · [Main theorem](Sleep.lean) · [Proof index](REFERENCE.md)
+[English Report](paper/Sleep-Is-All-You-Need.pdf) · [中文 PDF](paper/Sleep-Is-All-You-Need.zh-en.pdf) · [Main theorem](Sleep.lean) · [Proof index](REFERENCE.md)
 
 A job will take you a year. You spend a year doing it. The next day a company releases a free model that does it in a day. Should you have slept?
 
