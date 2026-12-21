@@ -30,12 +30,6 @@ At **n = 42**, five visits guarantee a factor of 2. Six guarantee 83/42. The six
 
 Section 9 changes one assumption. There are at least two researchers, each with a job costing **n > 1**. Everyone who starts on the first day of work pays full price. The method is free for everyone else the next day. To minimize the total bill, exactly one person should get up today and the rest tomorrow. The proof does not say who.
 
-## Read the paper
-
-Both PDFs follow the same 11 pages of the paper (v1.1.4). The bilingual edition pairs 102 numbered paragraphs, with English on the left and Chinese on the right. Paragraph numbers restart on each page. The cheaper plan is on page 7, paragraph 05.
-
-The [proof index](REFERENCE.md) maps each result to its Lean declarations. Start with [the alarm clock](Sleep/Clock.lean), [the finite visit rules](Sleep/Scope.lean) or [the problem of getting someone else out of bed](Sleep/Society.lean).
-
 ## Verify locally
 
 Install [elan](https://github.com/leanprover/elan). From the repository root, run
