@@ -29,6 +29,9 @@ def optimal_guarantee(n, b):
     """Return the least achievable worst-case ratio as an exact Fraction."""
     if n < 1 or b < 0:
         raise ValueError("n must be positive and b must be nonnegative")
+    # With no return visits, starting today at the initial quote is forced.
+    if b == 0:
+        return Fraction(n)
     rho = Fraction(2 * n - 1, n)
     # Theorem 3: at this budget the unrestricted optimum rho is attainable.
     if b >= (n - 1).bit_length():

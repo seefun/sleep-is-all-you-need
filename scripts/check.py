@@ -119,7 +119,10 @@ def tables():
 
 
 def guarantees(results):
-    from guarantee import optimal_guarantee
+    if __package__:
+        from .guarantee import optimal_guarantee
+    else:
+        from guarantee import optimal_guarantee
 
     # The calculator uses only Theorem 4, not the independent finite game.
     for n, (_, _, optima) in enumerate(results, 1):
