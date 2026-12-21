@@ -12,6 +12,10 @@ A job will take you a year. You spend a year doing it. The next day a company re
 
 Waiting would have saved 364 days of work and delayed delivery by two days. The author reports the first number. The editor supplies the second.
 
+<p align="center">
+  <img src="assets/figure-0.en.png" width="560" alt="Figure 0, a satire. The all-nighter group makes steady progress. When a new AI model comes out, the sleeping group shoots past it. Reviewer 2 asks for the raw data. The authors were in the control group." />
+</p>
+
 ## When should the alarm ring?
 
 Suppose the job costs **n ≥ 1** today. Every period you wait costs one unit. The job stays the same, old methods remain available, and all quotes are nonnegative integers. Until Section 9, your decision has no effect on future prices.
