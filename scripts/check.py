@@ -85,7 +85,7 @@ def independent_game(n):
         worst_excess = max(worst_excess, t+c[t]-oracle)
     assert (worst_ratio, worst_excess) == (rho, n-1)
     print("n =", n, "| paths", len(paths), "| game values", *optima)
-    return len(paths), target_count
+    return len(paths), target_count, optima
 
 
 def tables():
@@ -118,6 +118,23 @@ def tables():
     print("Table 3: sparse calendar", dates)
 
 
+def guarantees(results):
+    from guarantee import optimal_guarantee
+
+    # The calculator uses only Theorem 4, not the independent finite game.
+    for n, (_, _, optima) in enumerate(results, 1):
+        assert [optimal_guarantee(n, b) for b in range(len(optima))] == optima
+    year = [F(365), F(96, 5), F(29, 4), F(9, 2), F(156, 47), F(142, 51),
+            F(19, 8), F(32, 15), F(2), F(729, 365)]
+    assert [optimal_guarantee(365, b) for b in range(len(year))] == year
+    for n in range(1, 65):
+        saturation = (n - 1).bit_length()
+        values = [optimal_guarantee(n, b) for b in range(saturation + 1)]
+        assert values[0] == n and values[-1] == F(2*n-1, n)
+        assert all(x >= y for x, y in zip(values, values[1:]))
+    print("Exact budget-guarantee calculator passed.")
+
+
 def society():
     for m in range(2, 6):
         for n in range(1, 8):
@@ -140,11 +157,12 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Run without -O to enable assertions")
     results = [independent_game(n) for n in range(1, 9)]
-    paths = sum(count for count, _ in results)
-    targets = sum(count for _, count in results)
+    paths = sum(count for count, _, _ in results)
+    targets = sum(count for _, count, _ in results)
     assert (paths, targets) == (17576, 4488)
     print("Total paths:", paths)
     print("Rational target cases:", targets)
     tables()
+    guarantees(results)
     society()
     print("Finite regressions passed.")
